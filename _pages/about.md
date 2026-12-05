@@ -11,7 +11,7 @@ I am an incoming PHD student at Sun Yat-sen University (计算机学院) and She
 
 Publications
 ======
-1. [Zhang Y, Zeng R, et al. Complex-Valued Neural Network with Multi-Step Training for Single-Snapshot DOA Estimation. IEEE Geoscience and Remote Sensing Letters, 2024.](https://ieeexplore.ieee.org/abstract/document/10458139)
+1. Zhang Y, Zeng R, et al. Complex-Valued Neural Network with Multi-Step Training for Single-Snapshot DOA Estimation. IEEE Geoscience and Remote Sensing Letters, 2024.
 
 Skills and Interests
 ======
