@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an incoming PHD student at Sun Yat-sen University (计算机学院) and Shenzhen Loop Area Institude, advised by [Prof. Xu Chen](https://cse.sysu.edu.cn/teacher/ChenXu) (IEEE Fellow). I received my B.E. degree from Sun Yat-sen University. During my undergraduate studies, I had the honor of being mentored by [Prof. Kechao Cai](https://sece.sysu.edu.cn/szll/js/rztx/1389939.htm).
+I am an incoming PHD student at Sun Yat-sen University (计算机学院) and Shenzhen Loop Area Institude, advised by [Prof. Xu Chen](https://cse.sysu.edu.cn/teacher/ChenXu) (IEEE Fellow). I received my B.E. degree from Sun Yat-sen University, advised by [Prof. Kechao Cai](https://sece.sysu.edu.cn/szll/js/rztx/1389939.htm).
 
 Publications
 ======
