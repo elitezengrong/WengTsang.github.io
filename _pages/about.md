@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an incoming PHD student at Sun Yat-sen University and Shenzhen Loop Area Institude, advised by [Prof. Xu Chen](https://cse.sysu.edu.cn/teacher/ChenXu) (IEEE Fellow). My research interest includes DL, LLM, ML, and AI4Energy.
+I am an incoming PHD student at Sun Yat-sen University (计算机学院) and Shenzhen Loop Area Institude, advised by [Prof. Xu Chen](https://cse.sysu.edu.cn/teacher/ChenXu) (IEEE Fellow). My research interest includes DL, LLM, ML, and AI4Energy.
 
 I received the B.E. degree in the [School of Electronics and Communication Engineering](https://sece.sysu.edu.cn/), [Sun Yat-sen University](https://www.sysu.edu.cn/). During my undergraduate studies, I had the honor of being mentored by [Prof. Kechao Cai](https://sece.sysu.edu.cn/szll/js/rztx/1389939.htm).
 
